@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <title>Login | Daniel</title>
+</head>
+<body>
+ <div class="estrelas"></div>
+    <div class="formulario">
+        <h1>Login</h1>
+        <form onsubmit="return false">
+            <div class="caixa-formulario">
+                <input type="text" id="usuario" placeholder="Usuário" required>
+                <i class="bx bxs-user"></i>
+            </div>
+            <div class="caixa-formulario">
+    <input type="password" id="senha" placeholder="Senha" required>
+    <i class="bx bxs-lock-alt"></i>
+</div>
+<i class="bx bxs-show" id="toggleSenha" onclick="toggleVerSenha()" style="cursor:pointer; position:absolute; right:40px; top:50%; transform:translateY(-50%);"></i>
+            
+            <div class="caixa-lembrar-esqueci">
+                <label><input type="checkbox"> Lembrar</label>
+                <a href="Meme de n ligo.jpg" target="_blank">Esqueci minha senha</a>
+            </div>
+            
+            <a href="dashboard-roxo.html">
+            <button type="submit" onclick="fazerLogin()">Entrar</button>
+            </a>
+            <P id="mensagem"></P>
+
+            <div class="link-registro">
+                <p>Não tem conta?  <a href="MEME.webp" target="_blank">Registrar</a> </p>
+            </div>
+        </form>
+    </div>
+    
+    <script src="Script.js"></script>
+</body>
+</html>
